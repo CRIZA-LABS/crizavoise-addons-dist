@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "generated": "2026-11-29T17:50:46.994Z",
+  "runtime": {
+    "node": {
+      "version": "26.13.0",
+      "files": {
+        "windows": {
+          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/runtime-node-26.13.0/crizavoise-runtime-node-26.13.0-windows.zip",
+          "sha256": "8b8542e13d79e0d98a27977d1a42c874d3fd5a2af1fe5c5b9490ef657eea9b38",
+          "size": 38739702
+        }
+      }
+    }
+  },
+  "addons": [
+    {
+      "id": "whatsapp-link",
+      "name": "WhatsApp Link",
+      "version": "1.0.0",
+      "description": "Link your WhatsApp once with a QR code, then send bills straight from CrizaVoise.",
+      "notice": "Unofficial: works like WhatsApp Web on this PC (Edge or Chrome needed). Send bills only to your own customers. WhatsApp may restrict numbers that send unwanted or bulk messages, so it sends at most 60 an hour. Not affiliated with WhatsApp or Meta.",
+      "price": "",
+      "order": 10,
+      "runtime": "node",
+      "files": {
+        "windows": {
+          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/whatsapp-link-1.0.0/crizavoise-addon-whatsapp-link-1.0.0.zip",
+          "sha256": "f72e6b980ab85e36e209e66e2198338e41d4ce32351c08fab0dc87793f6d4d98",
+          "size": 11957126
+        }
+      }
+    },
+    {
+      "id": "barcode-labels",
+      "name": "Barcode Labels",
+      "version": "1.0.0",
+      "description": "Print barcode and price labels for your products, on A4 label sheets or a label-roll printer.",
+      "notice": "",
+      "price": "",
+      "order": 20,
+      "runtime": "node",
+      "files": {
+        "windows": {
+          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/barcode-labels-1.0.0/crizavoise-addon-barcode-labels-1.0.0.zip",
+          "sha256": "12c18a768c7ad5bd2aa73baa979b4dc75bda3d37e42fe6e028884d127bf1d1c4",
+          "size": 10845194
+        }
+      }
+    }
+  ]
+}
