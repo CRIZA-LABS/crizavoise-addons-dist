@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-29T17:50:46.994Z",
+  "generated": "2026-11-29T20:17:39.893Z",
   "runtime": {
     "node": {
       "version": "26.13.0",
@@ -17,7 +17,7 @@
     {
       "id": "whatsapp-link",
       "name": "WhatsApp Link",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Link your WhatsApp once with a QR code, then send bills straight from CrizaVoise.",
       "notice": "Unofficial: works like WhatsApp Web on this PC (Edge or Chrome needed). Send bills only to your own customers. WhatsApp may restrict numbers that send unwanted or bulk messages, so it sends at most 60 an hour. Not affiliated with WhatsApp or Meta.",
       "price": "",
@@ -25,16 +25,16 @@
       "runtime": "node",
       "files": {
         "windows": {
-          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/whatsapp-link-1.0.0/crizavoise-addon-whatsapp-link-1.0.0.zip",
-          "sha256": "f72e6b980ab85e36e209e66e2198338e41d4ce32351c08fab0dc87793f6d4d98",
-          "size": 11957126
+          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/whatsapp-link-1.1.0/crizavoise-addon-whatsapp-link-1.1.0.zip",
+          "sha256": "e1271b23079b65f9e8301b62416e5813f5d2d0a9f925d96a5b2e68b8bc4caee6",
+          "size": 11958676
         }
       }
     },
     {
       "id": "barcode-labels",
       "name": "Barcode Labels",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Print barcode and price labels for your products, on A4 label sheets or a label-roll printer.",
       "notice": "",
       "price": "",
@@ -42,9 +42,9 @@
       "runtime": "node",
       "files": {
         "windows": {
-          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/barcode-labels-1.0.0/crizavoise-addon-barcode-labels-1.0.0.zip",
-          "sha256": "12c18a768c7ad5bd2aa73baa979b4dc75bda3d37e42fe6e028884d127bf1d1c4",
-          "size": 10845194
+          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/barcode-labels-1.1.0/crizavoise-addon-barcode-labels-1.1.0.zip",
+          "sha256": "c463a9239dfdfa4ac290ade26774e4e2b8182c04c1265ec84b400294b4eb60cb",
+          "size": 10846736
         }
       }
     }
