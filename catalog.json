@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-11-30T08:17:04.484Z",
+  "generated": "2026-12-01T05:28:54.571Z",
   "runtime": {
     "node": {
       "version": "26.13.0",
@@ -17,7 +17,7 @@
     {
       "id": "whatsapp-link",
       "name": "WhatsApp Link",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "description": "Link your WhatsApp once with a QR code, then send bills straight from CrizaVoise.",
       "notice": "Unofficial: works like WhatsApp Web on this PC (Edge or Chrome needed). Send bills only to your own customers. WhatsApp may restrict numbers that send unwanted or bulk messages, so it sends at most 60 an hour. Not affiliated with WhatsApp or Meta.",
       "price": "",
@@ -25,9 +25,9 @@
       "runtime": "node",
       "files": {
         "windows": {
-          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/whatsapp-link-1.2.0/crizavoise-addon-whatsapp-link-1.2.0.zip",
-          "sha256": "ad68449f519eb9e81b9843463f436b7ea75fd57218b4fbacef467700ccc4d9cd",
-          "size": 15321952
+          "url": "https://github.com/CRIZA-LABS/crizavoise-addons-dist/releases/download/whatsapp-link-1.2.1/crizavoise-addon-whatsapp-link-1.2.1.zip",
+          "sha256": "77d43a5b36ab859fe956058d9545c043f044497f578a5d21f114180fe057a198",
+          "size": 15322917
         }
       }
     },
